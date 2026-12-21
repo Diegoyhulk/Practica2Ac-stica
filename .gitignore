@@ -1,0 +1,9 @@
+# Archivos generados por Unreal Engine
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+
+# Archivos temporales
+**/.vs/
+*.sln
